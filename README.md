@@ -14,6 +14,15 @@ Full scope, role breakdown, and design decisions live in the platform
 proposal shared with the project owner — this README covers what's
 actually built and how to run it.
 
+## Every page, at a glance
+
+![All 33 pages across Guest, Admin, Agency, Client, and Freelancer roles](assets/screenshots/collage.png)
+
+All 33 screens across every role — captured from the live seeded demo
+(see `scripts/build_screenshot_collage.php` to regenerate after a UI
+change; source screenshots aren't committed, only the composited
+collage).
+
 ## Status: Phase 7 — Freelancer Marketplace (Phase 5 still live on Cloudflare, cPanel deploy on hold)
 
 Working now:
