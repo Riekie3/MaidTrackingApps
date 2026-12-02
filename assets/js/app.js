@@ -44,6 +44,22 @@ document.addEventListener('click', function (e) {
     try { localStorage.setItem(THEME_KEY, next); } catch (err) {}
 });
 
+// --- Flash messages: success fades out on its own; errors stay put ------
+document.querySelectorAll('.alert.success').forEach(function (el) {
+    setTimeout(function () {
+        el.classList.add('is-leaving');
+        setTimeout(function () { el.remove(); }, 450);
+    }, 6000);
+});
+
+// --- Table rows that are links: keyboard + middle-click friendly ---------
+document.querySelectorAll('tr.row-link').forEach(function (tr) {
+    tr.setAttribute('tabindex', '0');
+    tr.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') tr.click();
+    });
+});
+
 // --- PWA: register the service worker ------------------------------------
 
 if ('serviceWorker' in navigator) {

@@ -5,7 +5,7 @@
 // network is down. That's enough to make the site installable as a PWA
 // without risking stale or cross-account content ever being served.
 
-const CACHE_NAME = 'maidtrack-shell-v1';
+const CACHE_NAME = 'maidtrack-shell-v2';
 const PRECACHE_URLS = [
     './assets/css/app.css',
     './assets/js/app.js',

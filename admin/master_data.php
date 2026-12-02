@@ -70,7 +70,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
     </div>
 
-    <div class="nav-links" style="margin-bottom:18px;background:var(--paper-raised);border:1px solid var(--line);border-radius:8px;padding:6px;display:inline-flex;flex-wrap:wrap;">
+    <div class="segmented">
         <a href="?tab=skills" class="<?= $tab === 'skills' ? 'active' : '' ?>">Skills</a>
         <a href="?tab=languages" class="<?= $tab === 'languages' ? 'active' : '' ?>">Languages</a>
         <a href="?tab=countries" class="<?= $tab === 'countries' ? 'active' : '' ?>">Countries</a>

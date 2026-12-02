@@ -46,7 +46,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
     </div>
 
-    <div class="nav-links" style="margin-bottom:18px;background:var(--paper-raised);border:1px solid var(--line);border-radius:8px;padding:6px;display:inline-flex;">
+    <div class="segmented">
         <a href="?type=housemaid" class="<?= $type === 'housemaid' ? 'active' : '' ?>">Agency housemaids</a>
         <a href="?type=freelancer" class="<?= $type === 'freelancer' ? 'active' : '' ?>">Independent freelancers</a>
     </div>

@@ -77,6 +77,7 @@ require __DIR__ . '/includes/header.php';
 ?>
 <div class="auth-wrap">
     <div class="auth-card">
+        <div class="auth-mark" aria-hidden="true">🧹</div>
         <h1>Welcome back</h1>
         <p class="sub">Log in to MaidTrack</p>
 
@@ -97,5 +98,6 @@ require __DIR__ . '/includes/header.php';
             <button type="submit" class="btn btn-primary" style="width:100%;">Log in</button>
         </form>
     </div>
+    <p class="auth-foot">Agencies, clients, freelancers and Admin all sign in here.</p>
 </div>
 <?php require __DIR__ . '/includes/footer.php'; ?>
